@@ -45,6 +45,8 @@ modules:
         - gvfs-nfs
         - libatomic
         - flashrom
+        - xcb-util-wm
+        - xcb-util-keysyms
       exclude:
         - alacritty
         - fuzzel
