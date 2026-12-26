@@ -121,7 +121,6 @@ modules:
         type: share
         folder: helium
         postinstall: |
-          ls /usr/share/helium
           ln -s /usr/share/helium/helium /usr/bin/helium
           cp /usr/share/helium/helium.desktop /usr/share/applications
           cp /usr/share/helium/product_logo_256.png /usr/share/icons/hicolor/256x256/apps
@@ -129,6 +128,7 @@ modules:
     system:
       enabled:
         - ntpd-rs
+        - rpm-ostreed-automatic.timer
   - type: chezmoi
     repository: "https://github.com/ArtikusHG/dotfiles"
     all-users: true
